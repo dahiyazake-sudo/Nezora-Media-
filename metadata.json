@@ -1,0 +1,6 @@
+{
+  "name": "Nezora Media",
+  "description": "Nezora Media - Digital media platform for news, entertainment, events, pageants, photo stories, videos, and community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
